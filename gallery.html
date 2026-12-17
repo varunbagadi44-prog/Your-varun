@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Permanent+Marker&display=swap">
+
+
+<style>
+
+body{
+    margin: 0;
+    padding: 20px;
+    font-family: "Permanent Marker", cursive;
+    background-color: rgb(34, 192, 255);
+}
+
+h1{
+    font-size: 50px;
+    color: tomato;
+    text-shadow: 2px 4px black;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.item img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.65;
+}
+
+.item img:hover{
+    transform: scale(1.35);
+}
+
+.Gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: 250px;
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.first {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.second {
+    grid-column: span 2;
+}
+
+.third,.fourth{
+    grid-row: span 2;
+}
+
+.item{
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.item h3{
+    position: absolute;
+    color: aliceblue;
+    font-weight: bold;
+    bottom: 0;
+    margin: 0;
+    padding: 15px 12px ;
+    font-size: 15px;
+    background: transparent;
+}
+
+@media(max-width:786px)
+ {
+   .Gallery
+    {
+        grid-template-columns: repeat(2,1fr);    
+    grid-auto-rows: 220px;
+    gap: 14px
+    }
+  
+}
+.first , .second{
+    grid-column: span 2;
+}
+.item img{
+    object-fit: cover;
+}
+
+@media(max-width:480px){
+    .Gallery{
+        grid-template-columns: 1fr;
+        grid-auto-rows: 280px;
+        gap: 15px;
+    }
+    .first,.second,.third{
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    .item h3{
+        font-size: 16px;
+    }
+}
+
+
+
+
+</style>
+
+    </head>
+<body>
+    <h1>Colors of Kolhapur Festivale.......!</h1>
+<div class="Gallery">
+
+     <div class="item first">
+        <img src="./image/ambabai.jpg" alt="">
+        <h3>अंबाबाई </h3>
+    </div>
+
+     <div class="item">
+        <img src="./image/ganpati.jpg" alt="">
+        <h3>लालबागचा राजा</h3>
+    </div>
+     <div class="item">
+        <img src="./image/jotiba.jpg" alt="">
+        <h3> जोतिबाची यात्रा</h3>
+    </div>
+
+     <div class="item second">
+        <img src="./image/avatr.jpg" alt="">
+        <h3>अवतार</h3>
+    </div>
+     <div class="item">
+        <img src="./image/gondhal.jpg" alt="">
+        <h3>गणपती विसर्जन</h3>
+    </div>
+
+     <div class="item third">
+        <img src="./image/bhandara.jpg" alt="">
+        <h3>भंडारा</h3>
+    </div>
+
+
+     <div class="item fourth">
+        <img src="./image/vithal.jpg" alt="">
+        <h3>जय हरी विठ्ठल</h3>
+    </div>
+
+    <div class="item">
+        <img src="./image/baba ramdas.jpg" alt="">
+        <h3>बाबा टिल्लू</h3>
+    </div>
+     <div class="item">
+        <img src="./image/baba ramdas.jpg" alt="">
+        <h3>बाबा टिल्लू</h3>
+    </div>
+    
+</div>
+ 
+</body>
+</html>
